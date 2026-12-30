@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para ti</title>
+<style>
+
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #fce4ec;
+        color: #000000;
+        text-align: center;
+        padding-top: 50px;
+    }
+    h1 {
+        color: #6a1b9a;
+    }
+p {
+    font-family: 'Georgia', serif;
+    font-size: 1.25rem;
+    line-height: 1.8;
+    color: #3d1e4d; /* Morado profundo elegante */
+    max-width: 600px;
+    margin: 20px auto;
+    text-align: center;
+}
+.tarjeta {
+    background-color: rgba(255, 255, 255, 0.85); /* Blanco suave translúcido */
+    max-width: 650px;
+    margin: 40px auto;
+    padding: 40px 30px;
+    border-radius: 16px;
+    box-shadow: 0 8px 24px rgba(106, 27, 154, 0.12); /* Sombra sutil morada */
+animation: aparecer 1.5s ease-out forwards;
+}
+@media (max-width: 600px) {
+    body {
+        padding: 20px 15px;
+    }
+    .tarjeta {
+        margin: 20px auto;
+        padding: 30px 20px;
+    }
+    p {
+        font-size: 1.1rem;
+        line-height: 1.65;
+    }
+}
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+.btn-recuerdos {
+    display: inline-block;
+    margin: 25px auto 10px;
+    padding: 12px 28px;
+    background-color: #3d1e4d;
+    color: #ffffff;
+    font-family: 'Georgia', serif;
+    font-size: 1rem;
+    letter-spacing: 1px;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(61, 30, 77, 0.2);
+    transition: transform 0.2s, background-color 0.2s;
+}
+
+.btn-recuerdos:hover {
+    background-color: #5a2d70;
+    transform: translateY(-2px);
+}
+
+.galeria {
+    display: none; /* Oculta hasta que presionen el botón */
+    margin-top: 25px;
+    animation: aparecer 1s ease-out forwards;
+}
+
+.galeria.visible {
+    display: block;
+}
+
+.foto-recuerdo {
+    margin-bottom: 25px;
+    background: #fff;
+    padding: 10px 10px 18px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.foto-recuerdo img {
+    width: 100%;
+    max-width: 480px;
+    border-radius: 6px;
+    display: block;
+    margin: 0 auto;
+}
+
+.foto-recuerdo p {
+    font-size: 0.95rem;
+    margin: 12px auto 0;
+    font-style: italic;
+    color: #555;
+}
+</style>
+</head>
+</div>
+<body>
+<div class="tarjeta">
+    <h1>¡Feliz Año Nuevo!</h1>
+</body>
+<p>Hola chére feliz año nuevo este es nuestro primer fin de año juntos y espero que el comienzo de este nuevo año este plagado de confianza y amor entre nosotros que este sea el inicio de muchos años juntos y la verdad lamento mucho no poder estar contigo ahora para poder abrazarte, espero que al final de este nuevo año nos permita estar juntos y que nos permitan amarnos y como promesa de este nuevo prometo quedarme sin importar que adversidades pasen que tantos desacuerdos tengamos yo siempre me quedare contigo ya que eres el mejor regalo que me pudo dar la vida y espero que nunca olvides lo mucho que te amo mon chére.</p>
+<div style="text-align: center; margin-top: 20px;">
+    <p style="font-size: 0.95rem; font-style: italic; margin-bottom: 8px;">
+        Dale play mientras lees...
+    </p>
+    <audio controls preload="none" src="Dedicacion.mp3" style="width: 100%; max-width: 360px;">
+        Tu navegador no soporta audio HTML.
+    </audio>
+</div>
+<div style="text-align: center;">
+    <button class="btn-recuerdos" onclick="mostrarRecuerdos()">Nuestro 2026 ✨</button>
+</div>
+
+<div id="galeria-2026" class="galeria">
+    <div class="foto-recuerdo">
+        <img src="PrimeraFoto.jpg" alt="Cuando nos conocimos">
+        <p>Nuestra Primera Foto Juntos.</p>
+    </div>
+
+    <div class="foto-recuerdo">
+        <img src="Dondeempezotodo.jpg" alt="Otro recuerdo especial">
+        <p>El Primer Dia.</p>
+    </div>
+
+    <!-- Para agregar más fotos, solo copia y pega un bloque <div class="foto-recuerdo">...</div> -->
+</div>
+<script>
+    function mostrarRecuerdos() {
+        const galeria = document.getElementById('galeria-2026');
+        galeria.classList.toggle('visible');
+    }
+</script>
+</html>
